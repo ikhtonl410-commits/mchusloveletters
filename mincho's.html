@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>min chô’s love letters</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
+
+    <style>
+        body { 
+            font-family: "Afacad Flux", sans-serif; 
+            text-align: center; 
+            padding: 50px; 
+            background-color: #fddde6;
+        }
+        .box { 
+            background: white; 
+            padding: 40px 30px; 
+            border-radius: 15px; 
+            display: inline-block; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05); 
+            max-width: 500px; 
+            width: 100%; 
+        }
+        h2 {
+            color: #d84b65; 
+            margin-top: 0;
+            font-weight: 600;
+        }
+        input[type="password"] { 
+            font-family: "Afacad Flux", sans-serif;
+            padding: 12px; 
+            font-size: 16px; 
+            border-radius: 8px; 
+            border: 1px solid #fbc2c4; 
+            width: 80%; 
+            margin-bottom: 15px; 
+            text-align: center; 
+            outline: none;
+        }
+        input[type="password"]:focus {
+            border-color: #d84b65;
+        }
+        button { 
+            font-family: "Afacad Flux", sans-serif;
+            padding: 10px 25px; 
+            font-size: 16px; 
+            background-color: #d84b65; 
+            color: white; 
+            border: none; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: 500;
+        }
+        button:hover { 
+            background-color: #be3951; 
+        }
+        #message { 
+            font-size: 18px; 
+            color: #2b2b2b; 
+            font-weight: 500; 
+            margin-top: 25px; 
+            min-height: 30px; 
+            line-height: 1.6; 
+            text-align: left; /* Căn lề trái cho tâm thư dễ đọc hơn */
+            white-space: pre-line; /* Giữ nguyên các dấu xuống dòng nếu có */
+        }
+        #error { 
+            font-size: 15px; 
+            color: #dc3545; 
+            margin-top: 15px; 
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Nhập mã bí mật của bạn:</h2>
+    <input type="password" id="passwordInput" placeholder="Nhập mã vào đây..." onkeypress="handleKeyPress(event)">
+    <br>
+    <button onclick="checkPassword()">Xem lời nhắn</button>
+    
+    <div id="error"></div>
+    <div id="message"></div>
+</div>
+
+<script>
+    // ĐÃ SỬA LỖI DẤU PHẨY Ở ĐÂY
+    const data = {
+        "vanchimituot": "lá thư này vchi được nhận từ một người chị cũng đa sầu đa cảm như vchi. chị biết chị em mình thân với nhau được như này là cả một quá trình=))))). hồi còn bùng binh chị không nghĩ sẽ có ngày mình ngồi ăn chung bàn với nhau, lập group nhắn tin với nhau đâu, thực sự đó. vậy mà có một vchi sẵn sàng cãi tay đôi với khánh để bênh chị, có 1 vchi an ủi chị, chửi bích diệp vì lỗi tại nó=)))). thực sự cảm ơn em vì những hành động ấy <3. chị biết vchi có nhiều khúc mắc trong tình cảm, và có vẻ em chưa sẵn sàng chia sẻ 100% với chị, hphuong với hân. nhưng không sao cả, điều đó không nói lên gì cả, chị biết, tình cảm, ý kiến ở mỗi người 1 khác, em có thể chọn cách chia sẻ hoặc giấu kín. nhưng nếu em muốn chia sẻ, 3 bọn chị sẵn sàng lắng nghe tâm sự của em, em không cần phải tự suy nghĩ rồi overthinking, xong lại ngồi khóc một mình, nó sẽ làm tăng khoảng cách giữa em và mọi người đấy. chị chỉ muốn nói rằng nếu có tâm sự thì cứ nói ra, ai cũng được, tự kể cho bản thân nghe cũng được, miễn là em nói ra được nỗi buồn của bản thân. mong em hai năm cấp 3 tới phải thật vui vẻ, yêu thương bản thân hết mình, dành nhiều thời gian hơn cho bản thân nhé.",
+        "haphuongngocxit": "lá thư này được gửi đến lhp từ “người mẹ thứ 2”. từ lúc tiếp xúc với hphuong, chị cảm thấy em là một người khá thẳng tính, một người không theo khuôn mẫu, và hơi… bựa= Balkan. tuy nhiên em là một người có chính kiến, có cá tính riêng của bản thân, nên dễ thấy em là một người khá hòa đồng. tiếp xúc đủ lâu, đủ thân mới thấy được cái nết “dịu dàng” hơn 1 xíu của hphuong, em khá là quấn người=), rất biết cách tạo thiện cảm cho người khác. không phải chị muốn nhai lại chuyện cũ, nhưng chị luôn khắc sâu trong đầu những lần em đứng ra bảo vệ chị, chẳng hạn như lần thằng khánh mắng chị oan này, hay lần bọn bên bok sang làm phiền mình, … những lúc đó chị cảm thấy hphuong ngầu lắm, cũng rất biết ơn vì em sẵn sàng đứng ra bênh chị. bây giờ hphuong mới lớp 10 thoi, chị mong em luôn sống là chính mình, yêu thương bản thân thật tốt, chúc cho tình chị em mình được dài lâu ha, hihi. với tư cách là 1 học sinh sắp ra trường, chị muốn nói với hphuong rằng hãy trân trọng những khoảnh khắc bên bạn bè, trân trọng những gì mình có, những gì xung quanh mình, vì 3 năm cấp 3 nhanh lắm, vèo một cái là hết rồi. nếu em muốn làm gì, thử gì, cứ mạnh dạn làm thui, muốn xin ý kiến hay tâm sự cứ nhắn tin cho chị, chị sẵn sàng nghe hết. chúc em học thật giỏi, có nhiều bạn bè, mối quan hệ tốt nhé. mãi iu <3",
+        "umbogiahan": "hâng là một trong những đứa em chị thấy khá là không giống vẻ bề ngoài=))))) ê, không phải chị chê em hay chị đánh giá em đâu, vì thực sự lúc chị lần đầu em gặp em (không nhớ rõ), cảm giác cái vibe em toát ra nó nhẹ nhàng, thục nữ đồ đồ á=). tiếp xúc đủ lâu cũng là lúc chị thấy em không quá hiền nhưng cũng không đến mức siêu quậy, kkkk. chúng ta thân hơn là nhờ việc em thích bảo phạm nhỉ:), nhưng ấn tượng của chị là em khá nhoi và xinh xắn cơ=). thui kệ bảo, chị chỉ muốn các em chị lớn lên thật hạnh phúc thôi, nghe hơi sến nhỉ=). chị rất trân trọng những mối quan hệ chị có, và là 1 người đã từng trải, chị muốn hân trong 2 năm cấp 3 còn lại phải thật biết ơn, trân quý những khoảnh khắc của em với những người bạn, khắc sâu vào trí nhớ nhé. chứ đến tầm bọn chị là thấy bồi hồi và tiếc nuối vì có nhiều thứ chưa làm lắm, nên cứ mạnh dạn thử mới nhé.",
+        "kngoccutephomaique": "ấn tượng của chị với ngọc là khá là trầm tính, nói chuyện nhỏ nhẹ dễ thương. sau khi tiếp xúc được một khoảng thời gian, chị thấy em còn trưởng thành hơn lhp= Balkan. em là một người kỹ tính, cẩn thận, nghiêm túc, chăm chỉ, toàn là những thứ tốt đẹp. em sẵn sàng tiếp thu những lời nói của người khác, những yêu cầu, đề nghị, góp ý … nữa. chị mong em tiếp tục trở thành phiên bản hoàn thiện hơn của bản thân, ngoan xinh iu cỡ này mà sau này không làm tịch or phó tịch là hơi phí nhỉ=)). ờm,... em để mắt tới con nhỏ hphuong giùm chị nha, trông nó có vẻ sẵn sàng lao đầu vào redflag lớm. mong tình bạn của 2 đứa bền lâu, chị nghĩ là ok thôi, tại trông hphuong như con gái em í=), nhỏ nhoi mà nghịch quỷ luôn.",
+        "gianguyenladodangghet": "ấn tượng của chị với nguyễn là m trông hiền lắm, nói chuyện cũng hiền cơ í, và đặc biệt là m giỏi vô cùng. từ việc em được thi học sinh giỏi toán, đến vượt cấp học lớp 12 với các anh chị, đủ để chứng minh một con người chăm chỉ rồi. nói chuyện với em khá là vui, nhất là lúc chị trêu m=). có một điều chị định giấu mãi cơ, nhưng đến lúc phải nói ra rồi. hmm, chuyện cũng chỉ là chị khá là có 1 cái tình cảm đặc biệt dành cho em ở 1 phương diện nào đấy=)). nghe có vẻ khó hiểu, nhưng chị rất ấn tượng cách em làm việc với mọi người, rồi nhìn xung quanh ai cũng quý em, chứng tỏ em là một người tốt. thì, lúc đó chị không thích diệp thật, từ sau vụ thằng khánh chửi chị đó, chị thực sự không thích nó tí nào. nhưng xong rồi sao, cảm giác càng ngày nó càng dính lấy em, chắc nó thích em từ lúc đó, chị cũng không thích lắm. nhưng không danh không phận thì làm được gì=))))))) chị chỉ biết nhìn, ấm ức rồi kể cho hphuong, vchi với hân thôi. chị còn bỏ tiền ra xem tarot xem em với chị có cái gì đó không, với cả xem diệp với em có thích nhau không cơ=))). hồi chị xem người ta bảo em với chị không phải là vô vọng, nhưng cái mối quan hệ này cần chính là thời gian, mà chị lại thiếu mất nó. chị học hết cấp 3 xong là coi như mình cũng không gặp nhau nhiều, mà thời gian đó cũng chính là thời gian em ôn thi như chị bây giờ. đó, cho nên chị cũng học cách buông bỏ. đó cũng là lý do chị hay né em đó, hihi. ê, nhưng mà lúc em đi với chị mà diệp nhìn thấy, rồi nó cứ lườm lườm chị í=), chị thấy buồn cười lắm, không hiểu sao luôn. thoi được rồi, đoạn tình cảm này có lẽ nên dừng ở đây nhỉ, cảm ơn em vì đã là một vệt sáng trong những ngày ôn thi mà nhìn giấy còn nhiều hơn nhìn đường của chị=). chúc em sang năm học giỏi hơn, đạt được những thành tựu mình mong muốn, và đỗ đại học nhé (đừng ngủ quên thi toán nha bà)",
+        "cucxingauombelac": "hì, từ làm quen qua confession trường mà h mình cx chơi vs nhau hơn 2 năm rùi nhở, nhớ mấy ngày đầu ngại ngùng đồ đồ, chỉ dám share gu nhạc cho nhau nghe, bây h mở đoạn chat ra toàn thấy ảnh đi ẻ của m th= Germany. Ấn tượng của t là m cao vờ lờ quanh béo ạ, 1m90, bảo share cho ngta 1 ít thì ko chịu đâu, hứ. Tính ra t vs m nhiều kỷ niệm xàm lui nhở, nào là tự nhiên gặp nhau ở cổng trường xong t đèo m về nhà t ăn cơm luôn=), nào là đi ăn lotteria chung, đi ún đô đô, cùng nhau share gu nhạc, nấu xói (cái này ít, ae t đang trong quá trình tích phước), chia sẻ tâm sự (toàn tâm sự xàm kiểu “m ơi vòi hoa sen nhà t thấp quá”, “m ơi đợi tí t ẻ xong t nghe (voice) nhé”, khi thì chụp cả ảnh đang ngồi trong nhà vệ sinh= Germany). Thật sự chơi với m giải trí cực kỳ, m mang lại cảm giác vô cùng thoải mái luôn í, so respect. Đợt m quên kỷ yếu t làm t khá buồn, mà t lại còn hành xử khiến m buồn hơn, huhu am sâu sodi; đáng lẽ t ko nên làm như thế, tại t bùn quá hiuhiu. Đừng để bụng nha quanh, béo đấy:>. Mong sau này m thật giàu để bao t ăn gà rán, dookki mỗi ngày, r có j mình đi concert các thứ cùng nhau nhỉ<3", 
+        "longtranquythoduynhat": "lá thư này xưng “chị-em” cho sến súa ha=)). ờm, … tính ra em vs chị chơi với nhau ít nhiều cũng được 2 năm hơn rồi nhỉ, từ 1 thằng bé nhắn tin hỏi chị “chị ơi trường khương đình như nào” cho đến bây giờ m đã gọi t là bà già rồi !!! bình thường mình cũng không gặp nhau nhiều lắm, nhưng mỗi khi nhắn tin là cả đống chuyện để nói ha=) nào là chuyện ông duy béo, chuyện người yêu của em, chuyện điểm tiếng anh, điểm toán, chuyện chị làm rơi móng tay= Germany, cách học ielts, … nói chuyện với em làm chị cảm thấy như kiểu mình có thêm 1 người em trai nữa vậy=) bình thường ít người gọi chị trống không như m lắm em. long cũng lớp 11 rồi, chị muốn nhắn nhủ đến em với tư cách một người sắp ra trường, rằng hãy trân trọng những khoảnh khắc với bạn bè, bây giờ nhìn nhau có khi thấy ghét chứ đến tầm như bọn chị là thấy bồi hồi ngay. và cái gì đến thì cũng phải đến, chị sắp kết thúc ba năm học cấp 3 rồi, cũng là lúc rời khỏi mái trường này, điều này cũng đồng nghĩa với việc chúng ta sẽ không còn gặp nhau nhiều. năm tới em lên lớp 12, chị chúc em học thật giỏi (m cố môn tiếng anh lên 9 giùm t cái?), chúc em đạt nhiều thành tựu mong muốn, và chúc em đỗ trường đại học mình thích nheee. nhớ kỷ yếu mời t về không t bờ lóc?!",
+        "linhchixaugai": "Lá thư đầu tiên và duy nhất t viết dài như này. Càng về đêm càng suy nghĩ nhiều nên t viết những dòng này cho chi. Ấn tượng của t với chi ko phải là chi xinh gái mà là… đến muộn hôm 28/8=)). Không khí lớp lúc đó thì khá im ắng cộng với việc trời đột nhiên mưa, từ đâu ra một con bèo áo hồng giữa đoàn người áo trắng đồng phục 😀và chi trở thành bạn cùng bàn của t từ đó. Hồi đó vừa mới chớm trưởng thành, vừa vào một môi trường mới, còn rất nhiều điều bỡ ngỡ, lúc đấy t cứ ngố ngố chả hiểu gì. Nhưng nhờ chi mà t đã giải ngố được biết bao nhiêu thứ=)) cũng chính chi là người giúp t vượt qua giai đoạn ko ổn định về mặt cảm xúc dù lúc đấy mình mới chỉ quen biết nhau được 1-2 tháng. Thực sự giai đoạn đó t chỉ biết bám víu vào m, m cũng chính là tia hy vọng mong manh của t lúc đó, ko thì khéo t tự kỉ thật quá=)))))). Nhớ hồi đó làm gì cũng rủ nhau đi, đi ăn sáng, mua nước, casting (cả 2 đều trượt:>), … tất cả t đều nhớ rõ. Trong khoảng thời gian 3 năm qua, t nhận ra chi là một người vô cùng tốt bụng, thực sự rất cảm ơn m vì m đã tốt bụng đến như vậy, (thường xuyên) thỉnh thoảng đanh đá (nhiều) 1 chút, tone giọng thì có thể là cao hơn tiếng ngựa hí, xinh xắn, gầy, ko ăn hành giống t, … ngồi với chi rất thoải mái luôn í, bro thực sự nghĩ gì nói đấy, lúc khôn thì trêu dai lắm, mà lúc đơ thì nhất quyết ko để ai đơ hơn mình, tốc độ bắt trend 2g, thậm chí là chuyện qua được 1 thời gian rồi mới “ê vụ này…”. Có lúc rảnh quá t vs chi thực sự đã thoại 4 thứ tiếng việt, anh, hàn, đức=)))) cái này có được tính là multi language ko chi nhỉ=))) ê chi ơi m hãy nhớ m là người duy nhất biết hết lịch sử tình trường của t đấy nhé, sang đức đừng có leak cho ai nhé=)))) chúc chi đỗ b1 tiếng đức, hanu khoa tiếng đức, rồi chúng mình đi ăn xiên với nhau hehe. Mong cho cuộc sống sau này của m thật hạnh phúc, an nhàn và mong những kỷ niệm của chúng ta trường tồn mãi nhé 💗",
+       "nhungbelbel": "Con nhung béo bùng kèo học off đi ăn bún. Giống như tiên, t rất thích cách m thể hiện cá tính của bản thân, cách m mạnh dạn nói ra điều mình nghĩ, và m học giỏi vô cùng. Chúc mừng con vợ được 102 hsa, giờ ae mình với nguyên lên lớp chỉ làm phiền cả lớp thôi=)). Hết lớp 10 t vs nhung nói chuyện vẫn còn sượng trân cơ, lớp 11 đã bình thường hóa mối quan hệ để rồi lớp 12 đi học thêm cứ sờ mó nhau thôi=). Nhớ những hôm mua bánh tráng, trà sữa, đi ăn kem, chè rồi mới đi học. Đi học thì lúc nào cô chữa cho mấy đứa kia thì 2 đứa lướt threat=))))))))))). Tối hôm trước khi chụp kỷ yếu qua nhà nhung ngủ vui vl:>. 11h vác nhau ra mixue mua trà về uống. Mồm 2 đứa hẹn nhau ko ngủ, nằm nói chuyện hết đêm xong, đến 2h đặt chuông ngủ 1 tiếng đến 3h rồi dậy đón c make up, mà thế quái nào ngủ đến 3h15 luôn=)). Tội c make đợi 30p. Suốt từ hè năm ngoái t vs nhung đã học chung lớp tiếng anh cô hallie rồi, học chung mới thấy thỉnh thoảng tư duy của con vợ này buồn cười vl=)))) sai chung thì cãi cô bằng được, cô bảo sai thì “con ko đồng ý với đáp án”, mỗi đứa sai 1 câu thì cãi nhau bằng thắng thì thôi, đứa nào thua thì “ờ nhỉ”, “á, à ừ”=)))) đi học thêm hay đi cãi nhau thì chưa biết. Nhung béo ơi sau này giàu đừng quên t nhé=)) sau này cuộc sống bần cùng khó khăn quá thì mình góp vốn mở tiệm in…"
+    };
+
+    function checkPassword() {
+        const passwordInput = document.getElementById("passwordInput").value.trim();
+        const messageDiv = document.getElementById("message");
+        const errorDiv = document.getElementById("error");
+
+        messageDiv.innerHTML = "";
+        errorDiv.innerText = "";
+
+        if (passwordInput === "") {
+            errorDiv.innerText = "Vui lòng nhập mã bí mật!";
+            return;
+        }
+
+        if (data[passwordInput]) {
+            messageDiv.innerHTML = data[passwordInput];
+        } else {
+            errorDiv.innerText = "Điền sai rùi. Hãy điền lại điii";
+        }
+    }
+
+    function handleKeyPress(event) {
+        if (event.key === "Enter") {
+            checkPassword();
+        }
+    }
+</script>
+
+</body>
+</html>
